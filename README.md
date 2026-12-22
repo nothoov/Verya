@@ -20,13 +20,15 @@
 
 Verya runs on **Windows 10 or 11 x64** with **.NET Framework 4.8**. Run `Verya-Setup-0.2-x64.exe` and open **Verya** from the Start menu. This installer is unsigned. The [release](https://github.com/nothoov/Verya/releases/tag/v0.2) includes a SHA-256 checksum.
 
-**Upgrading from 0.1?** Save any replay you want to keep, finish recording and exit Verya from the tray. Run the 0.2 installer once and keep the existing install folder. Your settings and clips stay in place.
+**Already using Verya?** The 0.2 installer was refreshed to add in-app updates. If you have 0.1 or the first 0.2 build, save your replay, finish any recording and exit Verya from the tray. Run the current installer once and keep the existing install folder. Your settings and clips stay in place. The first 0.2 build can't detect a replacement with the same version number.
 
 ## Updates
 
 Starting with 0.2, Verya checks GitHub for a stable release each time it starts. Open **Settings → Updates** to see your version, the latest release and the last check time. Choose **Check for updates** to check again.
 
-When a new version is ready, select **Update available** at the top of the app. Read the release notes or choose **Download update** to open the installer download in your browser. You decide when to run it.
+When a newer version is available, open **Update available** at the top of the app. Read the release notes in Verya, then choose **Update and restart**. You can cancel while the download is in progress.
+
+Verya checks the installer's SHA-256 checksum and version, installs it in the current folder, and reopens automatically. If a recording, replay, import or export is active, finish it first, then select **Update and restart** again.
 
 <details>
 <summary>See the Updates screen in Verya 0.2</summary>
