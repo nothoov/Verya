@@ -28,6 +28,13 @@ Starting with 0.2, Verya checks GitHub for a stable release each time it starts.
 
 When a new version is ready, select **Update available** at the top of the app. Read the release notes or choose **Download update** to open the installer download in your browser. You decide when to run it.
 
+<details>
+<summary>See the Updates screen in Verya 0.2</summary>
+
+![Verya Settings showing the installed and latest versions, last check time, and an Up to date status](docs/screenshots/updates.png)
+
+</details>
+
 ## Save your first replay
 
 1. Open **Capture → Recording**. Choose a monitor, game window or capture device, then check the audio source. A monitor recording includes everything visible on that screen.
