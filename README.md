@@ -7,17 +7,28 @@
   Between games, turn your music into a live wallpaper or a spectrum on your taskbar.
 </p>
 <p align="center">
-  <strong><a href="https://github.com/nothoov/Verya/releases/download/v0.1/Verya-Setup-0.1-x64.exe">Download Verya 0.1 for Windows x64</a></strong>
-  &nbsp; · &nbsp; <a href="https://github.com/nothoov/Verya/releases/tag/v0.1">Release notes</a>
+  <strong><a href="https://github.com/nothoov/Verya/releases/download/v0.2/Verya-Setup-0.2-x64.exe">Download Verya 0.2 for Windows x64</a></strong>
+  &nbsp; · &nbsp; <a href="https://github.com/nothoov/Verya/releases/tag/v0.2">Release notes</a>
+  &nbsp; · &nbsp; <a href="#updates">Updates</a>
   &nbsp; · &nbsp; <a href="#inside-verya">Screenshots</a>
   &nbsp; · &nbsp; <a href="#shortcuts">Shortcuts</a>
 </p>
 
 ![Verya's clip library with eight sample videos, thumbnail previews, search, sorting and favorites](docs/screenshots/library.png)
 
-## Save your first replay
+## Install Verya
 
-Verya runs on **Windows 10 or 11 x64** with **.NET Framework 4.8**. Run `Verya-Setup-0.1-x64.exe` and open **Verya** from the Start menu. This installer is unsigned. The [release](https://github.com/nothoov/Verya/releases/tag/v0.1) includes a SHA-256 checksum.
+Verya runs on **Windows 10 or 11 x64** with **.NET Framework 4.8**. Run `Verya-Setup-0.2-x64.exe` and open **Verya** from the Start menu. This installer is unsigned. The [release](https://github.com/nothoov/Verya/releases/tag/v0.2) includes a SHA-256 checksum.
+
+**Upgrading from 0.1?** Save any replay you want to keep, finish recording and exit Verya from the tray. Run the 0.2 installer once and keep the existing install folder. Your settings and clips stay in place.
+
+## Updates
+
+Starting with 0.2, Verya checks GitHub for a stable release each time it starts. Open **Settings → Updates** to see your version, the latest release and the last check time. Choose **Check for updates** to check again.
+
+When a new version is ready, select **Update available** at the top of the app. Read the release notes or choose **Download update** to open the installer download in your browser. You decide when to run it.
+
+## Save your first replay
 
 1. Open **Capture → Recording**. Choose a monitor, game window or capture device, then check the audio source. A monitor recording includes everything visible on that screen.
 2. Set **Clip length** and click **Enable replay**. Verya keeps a rolling buffer on disk. The default is 30 seconds.
@@ -64,6 +75,8 @@ Select a screenshot to see it at full size. The library above uses sample clips.
 Change global shortcuts under **Settings → Shortcuts**. Videos and audio go to `Videos\Verya` and screenshots go to `Pictures\Verya`. You can change both locations under **Settings → Save folders**.
 
 ## Help
+
+**CPU temperature and power** start automatically on supported systems with PawnIO installed. If Windows asks for administrator approval, it applies to the separate CPU reader, which closes when you exit Verya. If you canceled the prompt, open **Taskbar → Sensors → Retry**. The CPU and power checkboxes control which readings appear on the taskbar.
 
 If a recording comes out black, try a short test with the game in borderless or windowed mode. Some protected windows block capture. If a shortcut is already in use, pick another combination in **Settings → Shortcuts**.
 
