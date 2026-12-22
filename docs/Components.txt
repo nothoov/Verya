@@ -1,0 +1,51 @@
+Verya  |  Third-party components
+Private Windows build
+
+Paths below start in Engines. Versions come from the packaged files. The links
+identify upstream projects and notices. This inventory grants no additional
+rights to distribute the software, shaders or color profiles.
+
+Capture and media
+
+ffmpeg.exe   N-130505-g065ec55e1d-20261221
+ffprobe.exe  N-129341-gfdc95bc577-20261127
+The FFmpeg developers. Both builds report GPL-3.0-or-later. Run either program
+with -L for its notice or -buildconf for its build configuration.
+https://ffmpeg.org/legal.html
+https://github.com/FFmpeg/FFmpeg
+
+PresentMon.exe  2.6.1
+Intel Corporation. PresentMon uses the MIT license.
+https://github.com/GameTechDev/PresentMon/blob/main/LICENSE.txt
+
+Hardware sensors
+
+LHM/0.9.6/LibreHardwareMonitorLib.dll  0.9.6
+LibreHardwareMonitor uses MPL-2.0. The same folder includes Aga.Controls,
+BlackSharp.Core, DiskInfoToolkit, HidSharp, OxyPlot, RAMSPDToolkit-NDD,
+TaskScheduler and Microsoft .NET support assemblies. See the individual DLL
+properties for versions and the upstream project for separate notices.
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/blob/master/THIRD-PARTY-NOTICES.txt
+
+Scaling and color
+
+Scaler/xLabsScaler.exe  xLabsScaler Dev
+The local scaler identifies Spectre GameVision in its copyright metadata.
+It comes with resources.pri and Microsoft's Microsoft.UI.Xaml.dll
+(2.8.2501.31001). No separate scaler license was found in the supplied files.
+https://www.nuget.org/packages/Microsoft.UI.Xaml
+
+Scaler/effects/
+The shader headers carry individual author credits, source links and terms.
+For example, Ani4Kv2_ArtCNN_C4F32_i2.hlsl credits Sirosky's trained model
+under CC BY-NC 4.0 and Joao Chrisostomo's architecture under the MIT license.
+https://github.com/bloc97/Anime4K
+https://github.com/funnyplanter/CuNNy
+https://github.com/GPUOpen-Effects/FidelityFX-FSR
+https://creativecommons.org/licenses/by-nc/4.0/
+
+LUTs/
+The supplied .cube files include Earth film profiles and Leica Q3 conversions.
+See each file's header for available creator credits. The two Leica Q3 files
+cite https://bransfordmedia.com/luts.
