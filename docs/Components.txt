@@ -1,5 +1,5 @@
-Verya  |  Third-party components
-Private Windows build
+Verya  |  Bundled components and credits
+Copyright © xLabs
 
 Paths below start in Engines. Versions come from the packaged files. The links
 identify upstream projects and notices. This inventory grants no additional
@@ -31,9 +31,11 @@ https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/blob/master/THIRD-P
 Scaling and color
 
 Scaler/xLabsScaler.exe  xLabsScaler Dev
-The local scaler identifies Spectre GameVision in its copyright metadata.
-It comes with resources.pri and Microsoft's Microsoft.UI.Xaml.dll
-(2.8.2501.31001). No separate scaler license was found in the supplied files.
+Copyright © xLabs
+Verya uses xLabsScaler to upscale games and videos. The scaler is based on
+Magpie.Core by Blinue. It includes resources.pri and Microsoft.UI.Xaml.dll
+(2.8.2501.31001). No separate license file is bundled with the scaler.
+https://github.com/Blinue/Magpie
 https://www.nuget.org/packages/Microsoft.UI.Xaml
 
 Scaler/effects/

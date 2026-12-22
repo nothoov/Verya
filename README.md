@@ -7,8 +7,8 @@
   Between games, turn your music into a live wallpaper or a spectrum on your taskbar.
 </p>
 <p align="center">
-  <strong><a href="https://github.com/nothoov/Verya/releases/download/v0.2/Verya-Setup-0.2-x64.exe">Download Verya 0.2 for Windows x64</a></strong>
-  &nbsp; · &nbsp; <a href="https://github.com/nothoov/Verya/releases/tag/v0.2">Release notes</a>
+  <strong><a href="https://github.com/nothoov/Verya/releases/download/v0.3/Verya-Setup-0.3-x64.exe">Download Verya 0.3 for Windows x64</a></strong>
+  &nbsp; · &nbsp; <a href="https://github.com/nothoov/Verya/releases/tag/v0.3">Release notes</a>
   &nbsp; · &nbsp; <a href="#updates">Updates</a>
   &nbsp; · &nbsp; <a href="#inside-verya">Screenshots</a>
   &nbsp; · &nbsp; <a href="#shortcuts">Shortcuts</a>
@@ -18,9 +18,9 @@
 
 ## Install Verya
 
-Verya runs on **Windows 10 or 11 x64** with **.NET Framework 4.8**. Run `Verya-Setup-0.2-x64.exe` and open **Verya** from the Start menu. This installer is unsigned. The [release](https://github.com/nothoov/Verya/releases/tag/v0.2) includes a SHA-256 checksum.
+Verya runs on **Windows 10 or 11 x64** with **.NET Framework 4.8**. Run `Verya-Setup-0.3-x64.exe` and open **Verya** from the Start menu. This installer is unsigned. The [release](https://github.com/nothoov/Verya/releases/tag/v0.3) includes a SHA-256 checksum.
 
-**Already using Verya?** The 0.2 installer was refreshed to add in-app updates. If you have 0.1 or the first 0.2 build, save your replay, finish any recording and exit Verya from the tray. Run the current installer once and keep the existing install folder. Your settings and clips stay in place. The first 0.2 build can't detect a replacement with the same version number.
+**Already using Verya?** In **Settings → Updates**, choose **Check for updates**, then **Update and restart**. If your build lacks that option, save your replay, finish any recording, exit Verya from the tray and run the 0.3 installer in your existing folder. Your settings and clips stay in place.
 
 ## Updates
 
@@ -66,7 +66,7 @@ Select a screenshot to see it at full size. The library above uses sample clips.
 - **Visualizer** previews effects on the display you choose. Try a built-in scene, add your own photos and videos, or blend MilkDrop over a wallpaper.
 - **Taskbar** puts a live spectrum beside CPU, GPU and memory readings. You can set up a second strip with its own colors and position.
 - **Audio EQ** lets you shape a preset and add 64-bit VST2 effects. Applying it system-wide requires a separate installation of Equalizer APO. The mix stays active after you quit Verya. **Turn EQ off** restores the previous configuration.
-- **Upscaling** enlarges a game or video window. Choose fullscreen for one display or windowed mode to keep other apps in view.
+- **Upscaling** uses xLabsScaler to enlarge a game or video window. Choose fullscreen for one display or windowed mode to keep other apps in view.
 
 ## Shortcuts
 
