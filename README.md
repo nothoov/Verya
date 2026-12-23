@@ -7,14 +7,15 @@
   Between games, turn your music into a live wallpaper or a spectrum on your taskbar.
 </p>
 <p align="center">
-  <strong><a href="https://github.com/nothoov/Verya/releases/download/v0.4/Verya-Setup-0.4-x64.exe">Download Verya 0.4 for Windows x64</a></strong>
-  &nbsp; · &nbsp; <a href="https://github.com/nothoov/Verya/releases/tag/v0.4">Release notes</a>
+  <strong><a href="https://github.com/nothoov/Verya/releases/download/v0.5/Verya-Setup-0.5-x64.exe">Download Verya 0.5 for Windows x64</a></strong>
+  &nbsp; · &nbsp; <a href="https://github.com/nothoov/Verya/releases/tag/v0.5">Release notes</a>
+  &nbsp; · &nbsp; <a href="https://discord.gg/89YeTh3zgB">Discord support</a>
   &nbsp; · &nbsp; <a href="#updates">Updates</a>
   &nbsp; · &nbsp; <a href="#inside-verya">Screenshots</a>
   &nbsp; · &nbsp; <a href="#shortcuts">Shortcuts</a>
 </p>
 
-[![Verya 0.4 recorder with game detection, a 30-second clip length, and automatic replay storage](docs/screenshots/capture.png)](docs/screenshots/capture.png)
+[![Verya recorder with game detection, a 30-second clip length, and automatic replay storage](docs/screenshots/capture.png)](docs/screenshots/capture.png)
 
 ## Save your first clip
 
@@ -85,9 +86,9 @@ Change global shortcuts in **Capture → Hotkeys**. Choose save folders in **Cap
 
 ## Install Verya
 
-Verya runs on **Windows 10 or 11 x64** with **.NET Framework 4.8**. Run `Verya-Setup-0.4-x64.exe` and open **Verya** from the Start menu. This installer is unsigned. The [release](https://github.com/nothoov/Verya/releases/tag/v0.4) includes a SHA-256 checksum.
+Verya runs on **Windows 10 or 11 x64** with **.NET Framework 4.8**. Run `Verya-Setup-0.5-x64.exe` and open **Verya** from the Start menu. This installer is unsigned. The [release](https://github.com/nothoov/Verya/releases/tag/v0.5) includes a SHA-256 checksum.
 
-**Already using Verya?** In **Settings → Updates**, choose **Check for updates**, then **Update and restart**. If your build lacks that option, save your replay, finish any recording, exit Verya from the tray and run the 0.4 installer in your existing folder. Your settings and clips stay in place.
+**Already using Verya?** In **Settings → Updates**, choose **Check for updates**, then **Update and restart**. If your build lacks that option, save your replay, finish any recording, exit Verya from the tray and run the 0.5 installer in your existing folder. Your settings and clips stay in place.
 
 ## Updates
 
@@ -98,6 +99,8 @@ When a newer version is available, open **Update available** at the top of the a
 Verya checks the installer's SHA-256 checksum and version, installs it in the current folder, and reopens automatically. If a recording, replay, import or export is active, finish it first, then select **Update and restart** again.
 
 ## Help
+
+Open **Settings → Updates → Support** in Verya 0.5 or [join the Verya Discord](https://discord.gg/89YeTh3zgB) for help with recording, replay, and setup.
 
 **CPU temperature and power** start automatically on supported systems with PawnIO installed. If Windows asks for administrator approval, it applies to the separate CPU reader, which closes when you exit Verya. If you canceled the prompt, open **Tools → Taskbar** and choose **Retry** in the sensor settings. The CPU and power checkboxes control which readings appear on the taskbar.
 
