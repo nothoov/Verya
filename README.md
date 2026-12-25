@@ -1,111 +1,71 @@
 <p align="center">
-  <img src="docs/verya.png" width="88" height="88" alt="">
+  <img src="docs/verya.png" width="86" height="86" alt="">
 </p>
-<h1 align="center">Verya</h1>
+<h1 align="center">Verya 0.6</h1>
 <p align="center">
-  Press <strong>F8</strong> to save the play you just made, even during a full recording.<br>
-  Between games, turn your music into a live wallpaper or a spectrum on your taskbar.
+  A Windows clipping app for gameplay and screen recordings.<br>
+  Enable replay, press <strong>F8</strong> to save the last 30 seconds, then trim the clip or make a smaller copy for Discord.
 </p>
 <p align="center">
-  <strong><a href="https://github.com/nothoov/Verya/releases/download/v0.5/Verya-Setup-0.5-x64.exe">Download Verya 0.5 for Windows x64</a></strong>
-  &nbsp; · &nbsp; <a href="https://github.com/nothoov/Verya/releases/tag/v0.5">Release notes</a>
-  &nbsp; · &nbsp; <a href="https://discord.gg/89YeTh3zgB">Discord support</a>
-  &nbsp; · &nbsp; <a href="#updates">Updates</a>
-  &nbsp; · &nbsp; <a href="#inside-verya">Screenshots</a>
-  &nbsp; · &nbsp; <a href="#shortcuts">Shortcuts</a>
+  <strong><a href="https://github.com/nothoov/Verya/releases/download/v0.6/Verya-Setup-0.6-x64.exe">Download Verya 0.6 for Windows x64</a></strong>
+  · <a href="https://github.com/nothoov/Verya/releases/tag/v0.6">Release notes</a>
+  · <a href="#shortcuts">Shortcuts</a>
+  · <a href="#screenshots">Screenshots</a>
+  · <a href="https://discord.gg/89YeTh3zgB">Discord</a>
 </p>
 
-[![Verya recorder with game detection, a 30-second clip length, and automatic replay storage](docs/screenshots/capture.png)](docs/screenshots/capture.png)
+[![Verya 0.6 clip library with six sample videos, durations, favorites and search](docs/screenshots/library.png)](docs/screenshots/library.png)
 
 ## Save your first clip
 
-1. In **Capture → Recorder**, choose **Game or window** and **Auto-detect game**. Choose **Instant replay** under **Auto recording**. To record the desktop instead, select a monitor and click **Enable replay**.
-2. Set **Clip length** and launch your game. Check that Verya says **Replay on**. A new profile starts at one minute. The screenshots show a 30-second setup.
-3. After the moment you want, press **F8**. Verya saves the available footage to **Library** while replay continues. Save before you close the game.
+1. Open **Capture → Recording**. Pick **Desktop monitor** and a display, **Game or window** and a specific window, or **Camera or capture card** and a device.
+2. Choose a **Clip length** from 10 seconds to 10 minutes. The default is 30 seconds. For game sound, check **System audio in video** and select your playback device.
+3. Click **Enable replay** and look for **Replay on**. Verya keeps recent footage in a rolling buffer on disk.
+4. Press **F8** after the moment you want to keep. Open **My clips → Videos** to watch it. Replay keeps running, so you can save another highlight.
 
-For longer videos, press **Alt+F7** to start or stop recording. Press **F8** during the session to save a separate clip and mark that moment on the timeline. **Shift+F8** adds just the bookmark.
+**Recording a whole session?** Save any highlights first, stop replay, then press **F9** to start and again to finish. Replay and full recording run separately in 0.6. F8 only saves footage while replay is on.
 
-## Set quality and storage
+[![Capture settings for instant replay, video quality, encoder and system audio](docs/screenshots/capture.png)](docs/screenshots/capture.png)
 
-For 1080p at 60 FPS, start with **Capture → Quality → Standard**. Choose **Low** for a lighter load, **High** for 1440p, or adjust the resolution, frame rate and bitrate individually. **Match game** follows the frames delivered by Windows up to the display refresh rate. A game or display stall can still show up in a recording.
+## Trim and share
 
-Under **Capture → Recorder → Recording buffer**, choose where Verya keeps recent gameplay.
+Right-click a video in **My clips** and select **Play and trim**. Click **Trim clip**, move to each cut point, and use **Set start** and **Set end**. Choose **Save clip** to export your selection.
 
-| Mode | How replay works |
-| --- | --- |
-| Automatic | Checks estimated buffer size, free memory and temporary drive space when replay starts. Larger buffers use disk when space allows. |
-| Memory (RAM) | Keeps compressed video in memory. Avoids continuous disk writes. The limit under **Capture → PC storage** can shorten the available replay. |
-| Disk | Writes temporary segments while replay is running. Uses less RAM. |
+To make a smaller copy, right-click the video and select **Compress for Discord**. Choose your upload limit or enter a custom size, then click **Compress**. Verya saves a new MP4 next to the original. You choose where to share it.
 
-Your saved clips and recordings go to disk in all three modes. Verya copies the encoded video and audio when saving a replay. It can cut near a keyframe, so the length may vary slightly.
-
-### Fit a clip into a Discord upload
-
-Open the video, pause at each end of the highlight, and choose **Set start** and **Set end**. Click **Save clip**. In **Library**, open the new video's **⋯** menu and choose **Compress for Discord**.
-
-Enter the upload limit shown in Discord, then select **Compress**. Verya creates an MP4 beside the original on your PC. Choose **Copy file** and paste it into the chat yourself. Trimming first leaves more room for picture detail.
-
-## Inside Verya
-
-Select a screenshot to see it at full size.
-
-| Library | Capture quality |
-| --- | --- |
-| [![Library and first clip walkthrough](docs/screenshots/first-clip.png)](docs/screenshots/first-clip.png) | [![Recording presets, custom resolution and encoder controls](docs/screenshots/quality.png)](docs/screenshots/quality.png) |
-| **Game and microphone audio** | **Sound alerts** |
-| [![System audio and microphone controls](docs/screenshots/audio.png)](docs/screenshots/audio.png) | [![Sound alert volume and clip sound selection](docs/screenshots/sound-alerts.png)](docs/screenshots/sound-alerts.png) |
-| **In-game notifications** | **10-band equalizer** |
-| [![Choose a notification corner and display time](docs/screenshots/overlay.png)](docs/screenshots/overlay.png) | [![Equalizer presets and ten frequency bands](docs/screenshots/equalizer.png)](docs/screenshots/equalizer.png) |
-
-Use **Settings → Notifications** to pick the events you want to see or hear. **Sound alerts** controls volume. **Overlay** lets you choose any corner of the display and preview an alert.
-
-### More tools
-
-- **Visualizer** previews effects on the display you choose. Try a built-in scene, add your own photos and videos, or blend MilkDrop over a wallpaper.
-- **Taskbar** puts a live spectrum beside CPU, GPU and memory readings. You can set up a second strip with its own colors and position.
-- **Audio EQ** lets you shape a preset and add 64-bit VST2 effects. Applying it system-wide requires a separate installation of Equalizer APO. The mix stays active after you quit Verya. **Turn EQ off** restores the previous configuration.
-- **Upscaling** uses xLabsScaler to enlarge a game or video window. Choose fullscreen for one display or windowed mode to keep other apps in view.
+[![Compress for Discord with preset upload limits and a custom size option](docs/screenshots/compression.png)](docs/screenshots/compression.png)
 
 ## Shortcuts
 
-| Action | Default shortcut |
+| Action | Default keys |
 | --- | --- |
-| Save a replay, or save a clip and bookmark during a recording | **F8** |
-| Add a bookmark only | **Shift+F8** |
-| Start or stop a full recording | **Alt+F7** |
-| Start or stop instant replay | **Ctrl+Shift+F7** |
-| Take a screenshot | **F7** |
-| Switch to the game in front | **F10** |
-| Start or stop audio recording | **Ctrl+F9** |
-| Show or hide the FPS overlay | **Ctrl+F10** |
-| Open Library | **Ctrl+Shift+F11** |
-| Open the side library in Verya | **Ctrl+L** |
-| Find a tool in Verya | **Ctrl+K** |
+| Save a replay clip | **F8** |
+| Start or stop video recording | **F9** |
+| Take a screenshot | **F10** |
+| Start or stop audio recording | **Ctrl + F9** |
+| Start or stop replay | **Ctrl + Shift + F7** |
+| Open the library | **Ctrl + Shift + F11** |
 
-Change global shortcuts in **Capture → Hotkeys**. Choose save folders in **Capture → PC storage**. Existing profiles can keep their own shortcuts and clip lengths.
+Change these under **Capture → Shortcuts**. If a game already uses a key, select its binding and press a different combination. **Restore defaults** resets all six.
 
-## Install Verya
+With Verya in focus, **Ctrl + L** opens the side library, **Ctrl + K** searches the app, and **Ctrl + ,** opens Settings. Closing the window keeps Verya in the system tray with global shortcuts available. To quit, right-click the tray icon and choose **Exit Verya**.
 
-Verya runs on **Windows 10 or 11 x64** with **.NET Framework 4.8**. Run `Verya-Setup-0.5-x64.exe` and open **Verya** from the Start menu. This installer is unsigned. The [release](https://github.com/nothoov/Verya/releases/tag/v0.5) includes a SHA-256 checksum.
+## Screenshots
 
-**Already using Verya?** In **Settings → Updates**, choose **Check for updates**, then **Update and restart**. If your build lacks that option, save your replay, finish any recording, exit Verya from the tray and run the 0.5 installer in your existing folder. Your settings and clips stay in place.
+Click an image to view it at full size.
 
-## Updates
+| [![Keyboard shortcuts](docs/screenshots/shortcuts.png)](docs/screenshots/shortcuts.png) | [![Upscaling with window selection and Auto-Tune](docs/screenshots/upscaling.png)](docs/screenshots/upscaling.png) | [![Verya 0.6 settings](docs/screenshots/settings.png)](docs/screenshots/settings.png) |
+| :---: | :---: | :---: |
+| **Shortcuts** | **Upscaling** | **Settings** |
 
-Starting with 0.2, Verya checks GitHub for a stable release each time it starts. Open **Settings → Updates** to see your version, the latest release and the last check time. Choose **Check for updates** to check again.
+**Upscaling** works independently of recording. Choose an open game or video window, adjust the scaling and color settings, and save a profile for next time. Use **Desktop monitor** capture to record the scaled result.
 
-When a newer version is available, open **Update available** at the top of the app. Read the release notes in Verya, then choose **Update and restart**. You can cancel while the download is in progress.
+## Install and update
 
-Verya checks the installer's SHA-256 checksum and version, installs it in the current folder, and reopens automatically. If a recording, replay, import or export is active, finish it first, then select **Update and restart** again.
+Verya runs on 64-bit Windows 10 and 11 with .NET Framework 4.8. Run **Verya-Setup-0.6-x64.exe** and choose an installation folder. The installer is unsigned. You can compare its SHA-256 hash with [SHA256SUMS.txt](https://github.com/nothoov/Verya/releases/download/v0.6/SHA256SUMS.txt).
 
-## Help
+**Upgrading from 0.5?** If you used its equalizer, select **Audio EQ → Turn EQ off** in the old app first. Save your clips, stop recording and replay, then choose **Exit Verya** from the tray. Run the installer in your existing folder and review **Capture → Shortcuts** and **Capture → Save folders**. See the [0.6 release notes](https://github.com/nothoov/Verya/releases/tag/v0.6) for changes to recording modes and desktop features.
 
-Open **Settings → Updates → Support** in Verya 0.5 or [join the Verya Discord](https://discord.gg/89YeTh3zgB) for help with recording, replay, and setup.
+Download future updates from [Releases](https://github.com/nothoov/Verya/releases). For help, [join Discord](https://discord.gg/89YeTh3zgB) or [report an issue](https://github.com/nothoov/Verya/issues) with your Windows version, capture source and steps to reproduce the problem.
 
-**CPU temperature and power** start automatically on supported systems with PawnIO installed. If Windows asks for administrator approval, it applies to the separate CPU reader, which closes when you exit Verya. If you canceled the prompt, open **Tools → Taskbar** and choose **Retry** in the sensor settings. The CPU and power checkboxes control which readings appear on the taskbar.
-
-If a recording comes out black, try a short test with the game in borderless or windowed mode. Some protected windows block capture. If a shortcut is already in use, pick another combination in **Capture → Hotkeys**.
-
-[Report an issue](https://github.com/nothoov/Verya/issues/new) with your Windows version, capture source and steps to reproduce the problem. Please leave private recordings and personal details out of public reports.
-
-[All releases](https://github.com/nothoov/Verya/releases) · [Bundled components and credits](docs/Components.txt)
+[Bundled components and credits](docs/Components.txt)

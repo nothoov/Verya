@@ -1,4 +1,4 @@
-Verya  |  Bundled components and credits
+Verya 0.6  |  Bundled components and credits
 Copyright © xLabs
 
 Paths below start in Engines. Versions come from the packaged files. The links
@@ -17,16 +17,6 @@ https://github.com/FFmpeg/FFmpeg
 PresentMon.exe  2.6.1
 Intel Corporation. PresentMon uses the MIT license.
 https://github.com/GameTechDev/PresentMon/blob/main/LICENSE.txt
-
-Hardware sensors
-
-LHM/0.9.6/LibreHardwareMonitorLib.dll  0.9.6
-LibreHardwareMonitor uses MPL-2.0. The same folder includes Aga.Controls,
-BlackSharp.Core, DiskInfoToolkit, HidSharp, OxyPlot, RAMSPDToolkit-NDD,
-TaskScheduler and Microsoft .NET support assemblies. See the individual DLL
-properties for versions and the upstream project for separate notices.
-https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
-https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/blob/master/THIRD-PARTY-NOTICES.txt
 
 Scaling and color
 
